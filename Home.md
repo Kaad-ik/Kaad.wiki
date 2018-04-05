@@ -8,15 +8,22 @@ Maven (version 3.5) https://maven.apache.org/download.cgi
 
 ### Running the program
 Clone our remote repository into your local repo (https://github.com/Kaad-ik/Kaad.git).
+
 Start your IDE and import our great project.
+
 Solve problems by either Right click -> Maven -> Update project 
    or Project -> Clean...
+
 Run the application by Right click on the project -> Run as -> Spring Boot App
+
 View the program by starting a browser (recommended Google Chrome) and type localhost:8080.
+
 
 Tada you see our incredible development. 👍 💯 🥇 🍶 
 
+
 Any ❓ 
+
 
 Hope not 👶 
 
