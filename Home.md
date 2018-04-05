@@ -14,5 +14,7 @@ Solve problems by either Right click -> Maven -> Update project
 Run the application by Right click on the project -> Run as -> Spring Boot App
 View the program by starting a browser (recommended Google Chrome) and type localhost:8080.
 
-Tada you see our incredible development.
+Tada you see our incredible development. 👍 💯 🥇 🍶 
+Any ❓ 
+Hope not 👶 
 
