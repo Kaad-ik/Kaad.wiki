@@ -3,7 +3,10 @@
 ## Short introduction on how to run our great project. 💃 
 
 ### Requirements
-Recommended development tool: eclipse EE IDE
+Recommended development tool: 
+
+eclipse EE IDE
+
 Maven (version 3.5) https://maven.apache.org/download.cgi
 
 ### Running the program
@@ -16,7 +19,17 @@ Solve problems by either Right click -> Maven -> Update project
 
 Run the application by Right click on the project -> Run as -> Spring Boot App
 
-View the program by starting a browser (recommended Google Chrome) and type localhost:8080.
+View the program by starting a browser (recommended Google Chrome) and type localhost:8080. To see more you have to login to the program:
+
+Username: admin
+
+Password: admin
+
+or
+
+Username: Nick
+
+Password: nickname
 
 
 Tada you see our incredible development. 👍 💯 🥇 🍶 
