@@ -3,11 +3,9 @@
 ## Short introduction on how to run our great project. 💃 
 
 ### Requirements
-Recommended development tool: 
+Recommended development tool: eclipse EE IDE
 
-eclipse EE IDE
-
-Maven (version 3.5) https://maven.apache.org/download.cgi
+Other frameworks needed: Maven (version 3.5) https://maven.apache.org/download.cgi
 
 ### Running the program
 Clone our remote repository into your local repo (https://github.com/Kaad-ik/Kaad.git).
@@ -21,15 +19,11 @@ Run the application by Right click on the project -> Run as -> Spring Boot App
 
 View the program by starting a browser (recommended Google Chrome) and type localhost:8080. To see more you have to login to the program:
 
-Username: admin
-
-Password: admin
+username: admin, password: admin
 
 or
 
-Username: Nick
-
-Password: nickname
+username: Nick, password: nickname
 
 
 Tada you see our incredible development. 👍 💯 🥇 🍶 
