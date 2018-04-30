@@ -34,3 +34,11 @@ Any ❓
 
 Hope not 👶 
 
+
+
+VCS link: https://github.com/Kaad-ik/Kaad (Linkek egy külső oldalra)Linkek egy külső oldalra
+
+CI link: https://travis-ci.org/Kaad-ik/Kaad (Linkek egy külső oldalra)Linkek egy külső oldalra
+
+Documentation link: https://github.com/Kaad-ik/Kaad/wiki (Linkek egy külső oldalra)Linkek egy külső oldalra
+
